@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4309E26A-8F0F-4A79-86B0-E21271DB3E68}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp2</RootNamespace>
+    <AssemblyName>WindowsFormsApp2</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Processing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Processing.Designer.cs">
+      <DependentUpon>Processing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Registration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Registration.Designer.cs">
+      <DependentUpon>Registration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Result.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Result.Designer.cs">
+      <DependentUpon>Result.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rules.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rules.Designer.cs">
+      <DependentUpon>Rules.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SplashScreen.Designer.cs">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="State.cs" />
+    <Compile Include="Welcome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Welcome.Designer.cs">
+      <DependentUpon>Welcome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WellDone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WellDone.Designer.cs">
+      <DependentUpon>WellDone.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 10.Designer.cs">
+      <DependentUpon>Вопрос 10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 11.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 11.Designer.cs">
+      <DependentUpon>Вопрос 11.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 12.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 12.Designer.cs">
+      <DependentUpon>Вопрос 12.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 13.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 13.Designer.cs">
+      <DependentUpon>Вопрос 13.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 14.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 14.Designer.cs">
+      <DependentUpon>Вопрос 14.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 15.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 15.Designer.cs">
+      <DependentUpon>Вопрос 15.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 16.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 16.Designer.cs">
+      <DependentUpon>Вопрос 16.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 17.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 17.Designer.cs">
+      <DependentUpon>Вопрос 17.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 18.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 18.Designer.cs">
+      <DependentUpon>Вопрос 18.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 19.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 19.Designer.cs">
+      <DependentUpon>Вопрос 19.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 2.Designer.cs">
+      <DependentUpon>Вопрос 2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 20.Designer.cs">
+      <DependentUpon>Вопрос 20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 3.Designer.cs">
+      <DependentUpon>Вопрос 3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 4.Designer.cs">
+      <DependentUpon>Вопрос 4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 5.Designer.cs">
+      <DependentUpon>Вопрос 5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 6.Designer.cs">
+      <DependentUpon>Вопрос 6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 7.Designer.cs">
+      <DependentUpon>Вопрос 7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 8.Designer.cs">
+      <DependentUpon>Вопрос 8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос 9.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос 9.Designer.cs">
+      <DependentUpon>Вопрос 9.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Вопрос_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Вопрос_1.Designer.cs">
+      <DependentUpon>Вопрос_1.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Processing.resx">
+      <DependentUpon>Processing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Registration.resx">
+      <DependentUpon>Registration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Result.resx">
+      <DependentUpon>Result.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rules.resx">
+      <DependentUpon>Rules.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplashScreen.resx">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Welcome.resx">
+      <DependentUpon>Welcome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WellDone.resx">
+      <DependentUpon>WellDone.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 10.resx">
+      <DependentUpon>Вопрос 10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 11.resx">
+      <DependentUpon>Вопрос 11.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 12.resx">
+      <DependentUpon>Вопрос 12.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 13.resx">
+      <DependentUpon>Вопрос 13.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 14.resx">
+      <DependentUpon>Вопрос 14.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 15.resx">
+      <DependentUpon>Вопрос 15.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 16.resx">
+      <DependentUpon>Вопрос 16.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 17.resx">
+      <DependentUpon>Вопрос 17.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 18.resx">
+      <DependentUpon>Вопрос 18.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 19.resx">
+      <DependentUpon>Вопрос 19.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 2.resx">
+      <DependentUpon>Вопрос 2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 20.resx">
+      <DependentUpon>Вопрос 20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 3.resx">
+      <DependentUpon>Вопрос 3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 4.resx">
+      <DependentUpon>Вопрос 4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 5.resx">
+      <DependentUpon>Вопрос 5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 6.resx">
+      <DependentUpon>Вопрос 6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 7.resx">
+      <DependentUpon>Вопрос 7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 8.resx">
+      <DependentUpon>Вопрос 8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос 9.resx">
+      <DependentUpon>Вопрос 9.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Вопрос_1.resx">
+      <DependentUpon>Вопрос_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
